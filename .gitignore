@@ -1,0 +1,74 @@
+# =========================
+# Node & package managers
+# =========================
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-lock.yaml
+
+# =========================
+# Environment variables
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Build artifacts
+# =========================
+artifacts/
+cache/
+out/
+build/
+dist/
+
+# =========================
+# Hardhat
+# =========================
+.cache/
+artifacts/
+
+# =========================
+# Foundry
+# =========================
+out/
+cache/
+broadcast/
+
+# =========================
+# Truffle
+# =========================
+build/
+
+# =========================
+# Coverage
+# =========================
+coverage/
+coverage.json
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# OS / Editor junk
+# =========================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# =========================
+# Testing / temp files
+# =========================
+tmp/
+temp/
+
+# =========================
+# Contract metadata
+# =========================
+*.abi
+*.bin
